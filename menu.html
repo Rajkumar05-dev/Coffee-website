@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Shop Menu</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f3e5ab; 
+      font-family: Arial, sans-serif;
+    }
+    h1, h3 {
+      color: #6f4e37; 
+      font-weight: bold;
+    }
+    .menu-card {
+      background-color: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .menu-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+    }
+    .menu-card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .menu-card-body {
+      padding: 1rem;
+    }
+    .menu-card-body h5 {
+      color: #8b5e3c;
+      font-weight: bold;
+    }
+    .price {
+      color: #6f4e37;
+      font-weight: bold;
+    }
+     .add-to-cart>a{
+      text-decoration: none;
+      color: white;
+     }
+     /* .go-to>a{
+      text-decoration: none;
+      color: white;
+     } */
+    
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg" style="background-color: #6f4e37;">
+  <div class="container">
+    <a class="navbar-brand text-white" href="#">☕ Coffee Heaven</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#coffeeNavbar">
+      <span class="navbar-toggler-icon bg-white rounded"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="coffeeNavbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link text-white" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="contact.html">Contact</a></li>
+         <li class="nav-item"><a href="Cart.html" class="nav-link text-white" id="cartlink">cart</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container py-5">
+  <h1 class="text-center mb-5">Our Menu</h1> 
+
+  
+   <h3 class="mb-4">☕ Hot Drinks</h3>
+  <div class="row g-4 mb-5">
+    <div class="col-md-3 col-sm-6 ">
+      <div class="menu-card">
+        <img src="cappuccino.webp" alt="Espresso" class="w-100">
+        <div class="menu-card-body">
+          <h5>Espresso</h5>
+          <p class="price">120</p>
+          <button class="btn btn-sm w-100 add-to-cart" style="background-color: #6f4e37; color: white;">Add to cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6 product">
+      <div class="menu-card">
+        <img src="cappuccino.webp" alt="Cappuccino" class="w-100">
+        <div class="menu-card-body">
+          <h5>Cappuccino</h5>
+          <p class="price">150</p>
+          <button class="btn btn-sm w-100 add-to-cart" style="background-color: #6f4e37; color: white;">Add to cart</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <h3 class="mb-4">🥤 Cold Drinks</h3>
+  <div class="row g-4 mb-5">
+    <div class="col-md-3 col-sm-6 ">
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x200?text=Cold+Brew" alt="Cold Brew" class="w-100">
+        <div class="menu-card-body">
+          <h5>Cold Brew</h5>
+          <p class="price">₹180</p>
+          <button class="btn btn-sm w-100 add-to-cart" style="background-color: #6f4e37; color: white;">Add to cart</button>
+          
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6 ">
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x200?text=Iced+Latte" alt="Iced Latte" class="w-100">
+        <div class="menu-card-body">
+          <h5>Iced Latte</h5>
+          <p class="price">₹160</p>
+          <button class="btn btn-sm w-100 add-to-cart" style="background-color: #6f4e37; color: white;">Add to cart</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <h3 class="mb-4">🍪 Snacks</h3>
+  <div class="row g-4">
+    <div class="col-md-3 col-sm-6 ">
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x200?text=Brownie" alt="Brownie" class="w-100">
+        <div class="menu-card-body">
+          <h5>Chocolate Brownie</h5>
+          <p class="price">₹100</p>
+          <button class="btn btn-sm w-100 add-to-cart" style="background-color: #6f4e37; color: white;">Add to cart</div></button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x200?text=Croissant" alt="Croissant" class="w-100">
+        <div class="menu-card-body">
+          <h5>Butter Croissant</h5>
+          <p class="price">₹90</p>
+          <button class="btn btn-sm w-100 add-to-cart" style="background-color: #6f4e37; color: white;">Add to cart</button>
+          
+        </div>
+      </div>
+      <!-- <div class="d-grid gap-3 ">
+        <button
+          type="button"
+          class="btn btn-primary   go-to"
+          style="background-color: #6f4e37; color: white;">
+          <a href="cart.html">Go to cart</a>
+        </button>
+      </div> -->
+      
+</body>
+<script>
+  document.querySelectorAll(".add-to-cart").forEach(
+    button=>{
+    button.addEventListener("click",()=>{
+      const product=button.closest(".menu-card");
+     
+      
+      const imgSrc=product.querySelector("img").src;
+      const name=product.querySelector("h5").textContent;
+      const price=product.querySelector(".price").textContent;
+      
+      let cart=JSON.parse(localStorage.getItem("cart"))||[];
+      cart.push({imgSrc,name,price})
+      localStorage.setItem("cart",JSON.stringify(cart));
+      window.location.href="cart.html";
+      // alert(`${name}added to cart`)
+      
+  })
+    })
+</script>
+
+</html> 

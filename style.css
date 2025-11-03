@@ -1,0 +1,156 @@
+*{
+ padding: 0;
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+}
+header{
+    position: fixed;
+    display: flex;
+    width: 100%;
+    height: auto;
+    background-color: burlywood;
+}
+.logo>img{
+    width: 70px;
+    height: auto;
+}
+ h1{
+
+position: relative;
+left: 30%;
+color: aliceblue;
+ }
+.navbar{
+     display: flex;
+     /* position: relative; */
+    /* left: 5%;  */
+    padding-top: 4%;
+}
+.navbar a{
+
+    text-decoration: none;
+    margin-right: 70px;
+    color: brown;
+}
+.dropdown{
+    position: absolute;
+    left: 85%;
+    bottom: 0px;
+    background-color: burlywood;
+}
+.dropdown button{
+    background-color: burlywood;
+    color: brown;
+}
+/* .dropdown button:hover{
+    background-color: brown;
+    color:whitesmoke;
+} */
+  
+.background_image>img{
+    padding-top: 5%;
+    width:100%;
+    height: 450px;
+}
+/* .background_image>p{
+    font-weight:bolder ;
+    font-size: x-large;
+    color: white;
+    position: fixed;
+    top: 50%;
+    bottom: 10px;
+    left: 28%;
+} */
+ a>img{ 
+    border-radius: 5px;
+  border: 2px solid burlywood;
+    width: 98%;
+    height: 60% ;
+ }
+.product_image{
+    display: flex;
+    
+}
+ 
+div>p{
+    display: flex;
+    margin-left: 5%;
+}
+.product_image button{
+    display: flex;
+
+
+}
+
+  button{ 
+     position: relative;
+    margin-left: 7%;
+    padding: 5px;
+width: 100px;
+height: auto;
+ background-color: brown; 
+
+font-size: 15px;
+border-radius: 5px;
+border: burlywood;
+}
+button span{
+    color: white;
+}
+ section button:hover{
+background-color: burlywood;
+color: brown;
+}
+.Drinks_snacks{
+    padding-top: 7%;
+}
+.Drinks_snacks h2{
+    text-align: center;
+}
+.product_image1{
+    box-shadow: 5px 5px 0px 0px grey;
+display: flex; 
+flex-wrap: wrap;
+justify-content: space-between;
+}
+.product_image1>.cardtextstart img {
+    border-radius: 5%;
+    border: 2px solid burlywood;
+    width: 300px;
+    height: 70%;
+    margin: 5%;
+
+}
+.cardbody,h4,span{
+    margin-left: 5%;
+    color: brown;
+}
+.cardbody, button{
+    position: relative;
+    left: 15px;
+}
+
+footer{
+
+    width: 100%;
+    height: auto;
+    background-color: burlywood;
+    color:brown;
+    text-align:center;
+    padding: 20px;
+    
+}
+footer a{
+    
+    color:brown;
+    text-decoration: none;
+    margin: 0px 8px;
+}
+footer div{
+    position: relative;
+    left: 30%;
+}
+footer a:hover{
+
+    color: white;
+}
